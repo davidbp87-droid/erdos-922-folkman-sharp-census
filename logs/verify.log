@@ -1,0 +1,31 @@
+PASS n=1: Python census graphs_by_k matches
+PASS n=1: Python census sharp_by_k matches
+PASS n=1: Python census sharp_by_edges matches
+PASS n=2: Python census graphs_by_k matches
+PASS n=2: Python census sharp_by_k matches
+PASS n=2: Python census sharp_by_edges matches
+PASS n=3: Python census graphs_by_k matches
+PASS n=3: Python census sharp_by_k matches
+PASS n=3: Python census sharp_by_edges matches
+PASS n=4: Python census graphs_by_k matches
+PASS n=4: Python census sharp_by_k matches
+PASS n=4: Python census sharp_by_edges matches
+PASS n=5: Python census graphs_by_k matches
+PASS n=5: Python census sharp_by_k matches
+PASS n=5: Python census sharp_by_edges matches
+PASS n=6: Python census graphs_by_k matches
+PASS n=6: Python census sharp_by_k matches
+PASS n=6: Python census sharp_by_edges matches
+PASS n=7: total graphs == 2^C(n,2)
+PASS n=7: sharp <= graphs for every k
+PASS n=8: total graphs == 2^C(n,2)
+PASS n=8: sharp <= graphs for every k
+PASS n=7: 300 sampled graphs Python vs C eval agree
+PASS n=8: 150 sampled graphs Python vs C eval agree
+PASS Petersen: chi=3, k=4 >= 4, not sharp
+PASS C5: k=chi=3 sharp
+PASS K4: k=chi=4 sharp
+PASS K_{3,3}: k=chi=2 sharp
+PASS Mycielski M(C5): chi=4, k=4, sharp iff k=4
+PASS control: tampered sharp_total detected
+VERIFY PASS

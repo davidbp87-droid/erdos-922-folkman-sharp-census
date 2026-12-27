@@ -1,0 +1,40 @@
+n=1 total=1 sharp=1 sharp_by_k={'1': 1}
+n=2 total=2 sharp=2 sharp_by_k={'1': 1, '2': 1}
+n=3 total=8 sharp=8 sharp_by_k={'1': 1, '2': 6, '3': 1}
+n=4 total=64 sharp=64 sharp_by_k={'1': 1, '2': 40, '3': 22, '4': 1}
+n=5 total=1024 sharp=1024 sharp_by_k={'1': 1, '2': 375, '3': 582, '4': 65, '5': 1}
+n=6 total=32768 sharp=30028 sharp_by_k={'1': 1, '2': 5176, '3': 19637, '4': 5042, '5': 171, '6': 1}
+n=7 total=2097152 sharp=1513195 sharp_by_k={'1': 1, '2': 103236, '3': 883550, '4': 491848, '5': 34139, '6': 420, '7': 1}
+n=8 total=268435456 sharp=127792395 sharp_by_k={'1': 1, '2': 2922445, '3': 52256816, '4': 63948454, '5': 8461866, '6': 201824, '7': 988, '8': 1}
+PASS n=1: Python census graphs_by_k matches
+PASS n=1: Python census sharp_by_k matches
+PASS n=1: Python census sharp_by_edges matches
+PASS n=2: Python census graphs_by_k matches
+PASS n=2: Python census sharp_by_k matches
+PASS n=2: Python census sharp_by_edges matches
+PASS n=3: Python census graphs_by_k matches
+PASS n=3: Python census sharp_by_k matches
+PASS n=3: Python census sharp_by_edges matches
+PASS n=4: Python census graphs_by_k matches
+PASS n=4: Python census sharp_by_k matches
+PASS n=4: Python census sharp_by_edges matches
+PASS n=5: Python census graphs_by_k matches
+PASS n=5: Python census sharp_by_k matches
+PASS n=5: Python census sharp_by_edges matches
+PASS n=6: Python census graphs_by_k matches
+PASS n=6: Python census sharp_by_k matches
+PASS n=6: Python census sharp_by_edges matches
+PASS n=7: total graphs == 2^C(n,2)
+PASS n=7: sharp <= graphs for every k
+PASS n=8: total graphs == 2^C(n,2)
+PASS n=8: sharp <= graphs for every k
+PASS n=7: 300 sampled graphs Python vs C eval agree
+PASS n=8: 150 sampled graphs Python vs C eval agree
+PASS Petersen: chi=3, k=4 >= 4, not sharp
+PASS C5: k=chi=3 sharp
+PASS K4: k=chi=4 sharp
+PASS K_{3,3}: k=chi=2 sharp
+PASS Mycielski M(C5): chi=4, k=4, sharp iff k=4
+PASS control: tampered sharp_total detected
+VERIFY PASS
+RUN PASS
